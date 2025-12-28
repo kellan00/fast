@@ -1,0 +1,2851 @@
+{
+  "teamData": {
+    "id": "1000",
+    "name": "许德芝",
+    "level": "高级会员",
+    "leftTeamSize": 74,
+    "rightTeamSize": 18,
+    "parentId": null,
+    "placement": "root",
+    "children": [
+      {
+        "id": "1001",
+        "name": "徐加龙",
+        "level": "中级会员",
+        "leftTeamSize": 1,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1002",
+            "name": "杜超",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1001",
+            "placement": "left",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1003",
+        "name": "陈建芝",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 3,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1004",
+            "name": "王怀营",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1003",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1005",
+            "name": "王志远",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1003",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1006",
+            "name": "张春朵",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1003",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1007",
+        "name": "杨洁",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1008",
+        "name": "吕宜娟",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1009",
+        "name": "栾枫",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 6,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1010",
+            "name": "王雪峰",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1011",
+            "name": "栾林",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1012",
+            "name": "冯国芳",
+            "level": "中级会员",
+            "leftTeamSize": 1,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1016",
+                "name": "周子辰",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1012",
+                "placement": "left",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1013",
+            "name": "付海宝",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1014",
+            "name": "赵琴先",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1015",
+            "name": "杨艳艳",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1009",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1016",
+        "name": "孙海波",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1017",
+        "name": "栾森森",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1018",
+        "name": "郝艳梅",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 1,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1019",
+            "name": "信丹婕",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1018",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1020",
+        "name": "金秀洪",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1021",
+        "name": "刘冠萍",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1022",
+        "name": "王巍",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1023",
+        "name": "范爽",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1024",
+        "name": "李国静",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 1,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1025",
+            "name": "雷海峰",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1024",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1026",
+        "name": "张慧",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1027",
+        "name": "刘晓辉",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1028",
+        "name": "张桂兰",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1029",
+        "name": "张金丽",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1030",
+        "name": "岳玉红",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1031",
+        "name": "肖成昆",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1032",
+        "name": "赵微",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1033",
+        "name": "康英娟",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1034",
+        "name": "慕风春",
+        "level": "中级会员",
+        "leftTeamSize": 1,
+        "rightTeamSize": 11,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1035",
+            "name": "王志翔",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1036",
+            "name": "吕秀萍",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1037",
+            "name": "李秀芹",
+            "level": "中级会员",
+            "leftTeamSize": 2,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1038",
+                "name": "薛桂艳",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1037",
+                "placement": "left",
+                "children": []
+              },
+              {
+                "id": "1039",
+                "name": "侯韵萍",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1037",
+                "placement": "left",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1040",
+            "name": "王志翔",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1041",
+            "name": "庞云华",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1042",
+            "name": "李婉源",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1043",
+            "name": "时国华",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1044",
+            "name": "于美香",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1045",
+            "name": "巩海凤",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1034",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1046",
+                "name": "游晓萍",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1045",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1047",
+            "name": "宋宛书",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1034",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1048",
+                "name": "密丽娟",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1047",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1049",
+            "name": "郑倩倩",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1034",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1050",
+                "name": "丁原珍",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1049",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1055",
+            "name": "慕风秋",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1034",
+            "placement": "left",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1051",
+        "name": "薄宁",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1052",
+        "name": "孙静",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 2,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1053",
+            "name": "刘化兰",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1052",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1054",
+            "name": "徐相芝",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1052",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1055",
+        "name": "扈金凤",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1056",
+        "name": "刘洁",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1057",
+        "name": "潘杭岐",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1058",
+        "name": "王桂英",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1059",
+        "name": "李作田",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1060",
+        "name": "苏丹",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1061",
+        "name": "薛彩云",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1062",
+        "name": "高睿",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1063",
+        "name": "杜若齐",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1064",
+        "name": "王孝周",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1065",
+        "name": "郑海霞",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1066",
+        "name": "左艳凤",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1067",
+        "name": "郑海霞",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 1,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1068",
+            "name": "徐彬",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1067",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1069",
+        "name": "高雪莲",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1070",
+        "name": "赵春艳",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1071",
+        "name": "赵秀丽",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 2,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1072",
+            "name": "魏爽",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1071",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1073",
+            "name": "韩雅霏",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1071",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1074",
+        "name": "刘明丽",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1075",
+        "name": "李忠遥",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1076",
+        "name": "于娟",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1077",
+        "name": "刘乃伟",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1078",
+        "name": "李玉玲",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1079",
+        "name": "池仙花",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1080",
+        "name": "何连晓",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1081",
+        "name": "赵希明",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1082",
+        "name": "马利均",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 4,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1083",
+            "name": "赵兰英",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1082",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1084",
+            "name": "张丽美",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1082",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1085",
+            "name": "张兴梅",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1082",
+            "placement": "right",
+            "children": []
+          },
+          {
+            "id": "1086",
+            "name": "李艳",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1082",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1087",
+        "name": "胡文兰",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1088",
+        "name": "徐秀琴",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1089",
+        "name": "胡晓",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1090",
+        "name": "高玉芳",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1091",
+        "name": "李德红",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1092",
+        "name": "傅少杰",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1093",
+        "name": "董立华",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1094",
+        "name": "马辛格",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1095",
+        "name": "张继霞",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 1,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1206",
+            "name": "张宗勇",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1095",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1207",
+                "name": "彭洪艳",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1206",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1096",
+        "name": "马利红",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1097",
+        "name": "张金涛",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1098",
+        "name": "路兴华",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1099",
+        "name": "赵红娜",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1100",
+        "name": "潘兰花",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1101",
+        "name": "张婷婷",
+        "level": "高级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 1,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1102",
+            "name": "柏玉",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1101",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1103",
+        "name": "马宝美",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1104",
+        "name": "王元芳",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1105",
+        "name": "马春蕾",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1106",
+        "name": "袁国梁",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1107",
+        "name": "马凯龙",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 2,
+        "parentId": "1000",
+        "placement": "left",
+        "children": [
+          {
+            "id": "1108",
+            "name": "阿呷布哈莫",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 2,
+            "parentId": "1107",
+            "placement": "right",
+            "children": [
+              {
+                "id": "1109",
+                "name": "韩小宇",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1108",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1111",
+                "name": "杨思媛",
+                "level": "会员",
+                "leftTeamSize": 1,
+                "rightTeamSize": 0,
+                "parentId": "1108",
+                "placement": "right",
+                "children": [
+                  {
+                    "id": "1112",
+                    "name": "汲忱",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 1,
+                    "parentId": "1111",
+                    "placement": "left",
+                    "children": [
+                      {
+                        "id": "1112",
+                        "name": "文秀娟",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1112",
+                        "placement": "right",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1111",
+            "name": "唐晓凤",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1107",
+            "placement": "right",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1110",
+        "name": "马春秀",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1111",
+        "name": "汲广美",
+        "level": "高级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1112",
+        "name": "王艺霏",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1113",
+        "name": "刘夫美",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1114",
+        "name": "刘国清",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1115",
+        "name": "薄晓宇",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "left",
+        "children": []
+      },
+      {
+        "id": "1116",
+        "name": "马春刚",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1117",
+        "name": "卢圆香",
+        "level": "高级会员",
+        "leftTeamSize": 31,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": [
+          {
+            "id": "1118",
+            "name": "杨萍",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1119",
+            "name": "陈小丽",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 8,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1120",
+                "name": "黄江波",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1121",
+                "name": "王传玲",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1122",
+                "name": "王倩",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1123",
+                "name": "傅长虹",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1124",
+                "name": "李秀梅",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1125",
+                "name": "权艳敏",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1126",
+                "name": "季玉平",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1127",
+                "name": "孙玉兰",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1119",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1128",
+            "name": "刘夫英",
+            "level": "中级会员",
+            "leftTeamSize": 1,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1129",
+                "name": "陈晓倩",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 11,
+                "parentId": "1128",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1130",
+                    "name": "王丽",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1131",
+                    "name": "郁康美",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1132",
+                    "name": "邵美娟",
+                    "level": "中级会员",
+                    "leftTeamSize": 1,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": [
+                      {
+                        "id": "1133",
+                        "name": "胡承民",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1132",
+                        "placement": "left",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1134",
+                    "name": "张建莹",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1135",
+                    "name": "陈晓旭",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1136",
+                    "name": "朱玉芳",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1137",
+                    "name": "李朝兰",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1138",
+                    "name": "郭金双",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1139",
+                    "name": "苏庆艳",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1140",
+                    "name": "王兰",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1141",
+                    "name": "肖胜男",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 1,
+                    "parentId": "1129",
+                    "placement": "right",
+                    "children": [
+                      {
+                        "id": "1142",
+                        "name": "肖胜娟",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 1,
+                        "parentId": "1141",
+                        "placement": "right",
+                        "children": [
+                          {
+                            "id": "1143",
+                            "name": "刘东霞",
+                            "level": "会员",
+                            "leftTeamSize": 0,
+                            "rightTeamSize": 0,
+                            "parentId": "1142",
+                            "placement": "right",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1144",
+            "name": "杨小平",
+            "level": "会员",
+            "leftTeamSize": 1,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1145",
+                "name": "孙丽华",
+                "level": "会员",
+                "leftTeamSize": 1,
+                "rightTeamSize": 0,
+                "parentId": "1144",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1146",
+                    "name": "王培凯",
+                    "level": "会员",
+                    "leftTeamSize": 1,
+                    "rightTeamSize": 0,
+                    "parentId": "1145",
+                    "placement": "left",
+                    "children": [
+                      {
+                        "id": "1147",
+                        "name": "陈荣荣",
+                        "level": "会员",
+                        "leftTeamSize": 1,
+                        "rightTeamSize": 0,
+                        "parentId": "1146",
+                        "placement": "left",
+                        "children": [
+                          {
+                            "id": "1148",
+                            "name": "高静",
+                            "level": "高级会员",
+                            "leftTeamSize": 0,
+                            "rightTeamSize": 1,
+                            "parentId": "1147",
+                            "placement": "left",
+                            "children": [
+                              {
+                                "id": "1149",
+                                "name": "王兴梅",
+                                "level": "会员",
+                                "leftTeamSize": 1,
+                                "rightTeamSize": 0,
+                                "parentId": "1148",
+                                "placement": "right",
+                                "children": [
+                                  {
+                                    "id": "1150",
+                                    "name": "张文波",
+                                    "level": "中级会员",
+                                    "leftTeamSize": 1,
+                                    "rightTeamSize": 0,
+                                    "parentId": "1149",
+                                    "placement": "left",
+                                    "children": [
+                                      {
+                                        "id": "1151",
+                                        "name": "马立立",
+                                        "level": "中级会员",
+                                        "leftTeamSize": 1,
+                                        "rightTeamSize": 0,
+                                        "parentId": "1150",
+                                        "placement": "left",
+                                        "children": [
+                                          {
+                                            "id": "1152",
+                                            "name": "杨小平",
+                                            "level": "中级会员",
+                                            "leftTeamSize": 0,
+                                            "rightTeamSize": 0,
+                                            "parentId": "1151",
+                                            "placement": "left",
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1153",
+            "name": "张继兰",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1154",
+            "name": "孙孝平",
+            "level": "中级会员",
+            "leftTeamSize": 1,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1155",
+                "name": "刘肖翠",
+                "level": "会员",
+                "leftTeamSize": 1,
+                "rightTeamSize": 0,
+                "parentId": "1154",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1156",
+                    "name": "郭艳妮",
+                    "level": "中级会员",
+                    "leftTeamSize": 1,
+                    "rightTeamSize": 0,
+                    "parentId": "1155",
+                    "placement": "left",
+                    "children": [
+                      {
+                        "id": "1157",
+                        "name": "马春梅",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1156",
+                        "placement": "left",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1158",
+            "name": "秦四娟",
+            "level": "中级会员",
+            "leftTeamSize": 1,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1159",
+                "name": "陆瑶",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 2,
+                "parentId": "1158",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1160",
+                    "name": "马涛",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1159",
+                    "placement": "right",
+                    "children": []
+                  },
+                  {
+                    "id": "1161",
+                    "name": "马宝美",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1159",
+                    "placement": "right",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1162",
+            "name": "陈颜丽",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1163",
+            "name": "赵士花",
+            "level": "高级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1164",
+                "name": "龚涛",
+                "level": "中级会员",
+                "leftTeamSize": 7,
+                "rightTeamSize": 0,
+                "parentId": "1163",
+                "placement": "right",
+                "children": [
+                  {
+                    "id": "1165",
+                    "name": "马珏懿",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1166",
+                    "name": "王梓峻",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 4,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": [
+                      {
+                        "id": "1172",
+                        "name": "王绪友",
+                        "level": "中级会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1166",
+                        "placement": "right",
+                        "children": []
+                      },
+                      {
+                        "id": "1172",
+                        "name": "韩殿彰",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1166",
+                        "placement": "right",
+                        "children": []
+                      },
+                      {
+                        "id": "1172",
+                        "name": "龚著乾",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1166",
+                        "placement": "right",
+                        "children": []
+                      },
+                      {
+                        "id": "1172",
+                        "name": "申家进",
+                        "level": "会员",
+                        "leftTeamSize": 0,
+                        "rightTeamSize": 0,
+                        "parentId": "1166",
+                        "placement": "right",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "1167",
+                    "name": "李宝芬",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1168",
+                    "name": "李小鲁",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1169",
+                    "name": "解树芳",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1173",
+                    "name": "傅绍富",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1174",
+                    "name": "刘广高",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1164",
+                    "placement": "left",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "1175",
+            "name": "许艳红",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 8,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1176",
+                "name": "刘芳",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1177",
+                "name": "李继艳",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1178",
+                "name": "连玉贯",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1179",
+                "name": "郑敏",
+                "level": "中级会员",
+                "leftTeamSize": 1,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": [
+                  {
+                    "id": "1184",
+                    "name": "葛富云",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1179",
+                    "placement": "left",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "1180",
+                "name": "葛富云",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1181",
+                "name": "许永利",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1182",
+                "name": "李守英",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1183",
+                "name": "李洋",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1175",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1185",
+            "name": "王连梅",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1186",
+            "name": "王福香",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1187",
+            "name": "贾瑞艳",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1188",
+            "name": "陈云霞",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1189",
+            "name": "任丽",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1190",
+            "name": "刘夫翠",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1191",
+            "name": "乔继菊",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 4,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1192",
+                "name": "乔继花",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1191",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1193",
+                "name": "王奎丽",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1191",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1194",
+                "name": "吴绍英",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1191",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1195",
+                "name": "吴燕",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1191",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1196",
+            "name": "刘树娟",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1197",
+            "name": "戴源曼",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1198",
+                "name": "李彩凤",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1197",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1199",
+            "name": "郭青",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1200",
+            "name": "刘晓梅",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1201",
+            "name": "陈金霞",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1202",
+            "name": "马生娟",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1203",
+            "name": "谷强明",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1204",
+            "name": "马利红",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1205",
+            "name": "张继霞",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1208",
+            "name": "刘传梅",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1209",
+            "name": "刘洪雁",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 1,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1210",
+                "name": "邱纪艳",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1209",
+                "placement": "right",
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "1211",
+            "name": "孟彦芝",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1212",
+            "name": "甄学龙",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1117",
+            "placement": "left",
+            "children": []
+          },
+          {
+            "id": "1213",
+            "name": "苏朝玲",
+            "level": "中级会员",
+            "leftTeamSize": 4,
+            "rightTeamSize": 8,
+            "parentId": "1117",
+            "placement": "left",
+            "children": [
+              {
+                "id": "1214",
+                "name": "苏广芹",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1215",
+                "name": "刘艳",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1216",
+                "name": "胡振银",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1217",
+                "name": "刘西超",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1218",
+                "name": "李加慧",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1219",
+                "name": "张志全",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1220",
+                "name": "程玉强",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1221",
+                "name": "刘丽萍",
+                "level": "会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "right",
+                "children": []
+              },
+              {
+                "id": "1222",
+                "name": "公爱英",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "left",
+                "children": []
+              },
+              {
+                "id": "1223",
+                "name": "孙文荣",
+                "level": "中级会员",
+                "leftTeamSize": 2,
+                "rightTeamSize": 0,
+                "parentId": "1213",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1224",
+                    "name": "韩希芳",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1223",
+                    "placement": "left",
+                    "children": []
+                  },
+                  {
+                    "id": "1225",
+                    "name": "张艳",
+                    "level": "中级会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1223",
+                    "placement": "left",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "1226",
+                "name": "米荣兰",
+                "level": "高级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 1,
+                "parentId": "1213",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1229",
+                    "name": "姜海花",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1226",
+                    "placement": "right",
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "1227",
+                "name": "钟其安",
+                "level": "中级会员",
+                "leftTeamSize": 0,
+                "rightTeamSize": 1,
+                "parentId": "1213",
+                "placement": "left",
+                "children": [
+                  {
+                    "id": "1228",
+                    "name": "许成安",
+                    "level": "会员",
+                    "leftTeamSize": 0,
+                    "rightTeamSize": 0,
+                    "parentId": "1227",
+                    "placement": "right",
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "1230",
+        "name": "王燕红",
+        "level": "中级会员",
+        "leftTeamSize": 1,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": [
+          {
+            "id": "1231",
+            "name": "马现敏",
+            "level": "中级会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1230",
+            "placement": "left",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1232",
+        "name": "刘香颖",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1233",
+        "name": "王新玲",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1234",
+        "name": "王绪芬",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1235",
+        "name": "马凯龙",
+        "level": "中级会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1236",
+        "name": "孙仲莲",
+        "level": "中级会员",
+        "leftTeamSize": 1,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": [
+          {
+            "id": "1237",
+            "name": "马浩然",
+            "level": "会员",
+            "leftTeamSize": 0,
+            "rightTeamSize": 0,
+            "parentId": "1236",
+            "placement": "left",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "1238",
+        "name": "王效杰",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1239",
+        "name": "卢元娜",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1240",
+        "name": "张祥发",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1241",
+        "name": "卢元军",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1242",
+        "name": "魏晓芳",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1243",
+        "name": "王典典",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1244",
+        "name": "王新玲",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1245",
+        "name": "王培强",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      },
+      {
+        "id": "1246",
+        "name": "刘书梅",
+        "level": "会员",
+        "leftTeamSize": 0,
+        "rightTeamSize": 0,
+        "parentId": "1000",
+        "placement": "right",
+        "children": []
+      }
+    ]
+  },
+  "expandedNodes": {
+    "1000": true,
+    "1001": true,
+    "1002": false,
+    "1003": true,
+    "1004": false,
+    "1005": false,
+    "1006": false,
+    "1007": true,
+    "1008": true,
+    "1009": true,
+    "1010": false,
+    "1011": false,
+    "1012": false,
+    "1013": false,
+    "1014": false,
+    "1015": false,
+    "1016": true,
+    "1017": true,
+    "1018": true,
+    "1019": false,
+    "1020": true,
+    "1021": true,
+    "1022": true,
+    "1023": true,
+    "1024": true,
+    "1025": false,
+    "1026": true,
+    "1027": true,
+    "1028": true,
+    "1029": true,
+    "1030": true,
+    "1031": true,
+    "1032": true,
+    "1033": true,
+    "1034": true,
+    "1035": false,
+    "1036": false,
+    "1037": false,
+    "1038": false,
+    "1039": false,
+    "1040": false,
+    "1041": false,
+    "1042": false,
+    "1043": false,
+    "1044": false,
+    "1045": false,
+    "1046": false,
+    "1047": false,
+    "1048": false,
+    "1049": false,
+    "1050": false,
+    "1051": true,
+    "1052": true,
+    "1053": false,
+    "1054": false,
+    "1055": true,
+    "1056": true,
+    "1057": true,
+    "1058": true,
+    "1059": true,
+    "1060": true,
+    "1061": true,
+    "1062": true,
+    "1063": true,
+    "1064": true,
+    "1065": true,
+    "1066": true,
+    "1067": true,
+    "1068": false,
+    "1069": true,
+    "1070": true,
+    "1071": true,
+    "1072": false,
+    "1073": false,
+    "1074": true,
+    "1075": true,
+    "1076": true,
+    "1077": true,
+    "1078": true,
+    "1079": true,
+    "1080": true,
+    "1081": true,
+    "1082": true,
+    "1083": false,
+    "1084": false,
+    "1085": false,
+    "1086": false,
+    "1087": true,
+    "1088": true,
+    "1089": true,
+    "1090": true,
+    "1091": true,
+    "1092": true,
+    "1093": true,
+    "1094": true,
+    "1095": true,
+    "1096": true,
+    "1097": true,
+    "1098": true,
+    "1099": true,
+    "1100": true,
+    "1101": true,
+    "1102": false,
+    "1103": true,
+    "1104": true,
+    "1105": true,
+    "1106": true,
+    "1107": true,
+    "1108": false,
+    "1109": false,
+    "1110": true,
+    "1111": true,
+    "1112": true,
+    "1113": true,
+    "1114": true,
+    "1115": true,
+    "1116": true,
+    "1117": true,
+    "1118": false,
+    "1119": false,
+    "1120": false,
+    "1121": false,
+    "1122": false,
+    "1123": false,
+    "1124": false,
+    "1125": false,
+    "1126": false,
+    "1127": false,
+    "1128": false,
+    "1129": false,
+    "1130": false,
+    "1131": false,
+    "1132": false,
+    "1133": false,
+    "1134": false,
+    "1135": false,
+    "1136": false,
+    "1137": false,
+    "1138": false,
+    "1139": false,
+    "1140": false,
+    "1141": false,
+    "1142": false,
+    "1143": false,
+    "1144": false,
+    "1145": false,
+    "1146": false,
+    "1147": false,
+    "1148": false,
+    "1149": false,
+    "1150": false,
+    "1151": false,
+    "1152": false,
+    "1153": false,
+    "1154": false,
+    "1155": false,
+    "1156": false,
+    "1157": false,
+    "1158": false,
+    "1159": false,
+    "1160": false,
+    "1161": false,
+    "1162": false,
+    "1163": false,
+    "1164": false,
+    "1165": false,
+    "1166": false,
+    "1167": false,
+    "1168": false,
+    "1169": false,
+    "1170": true,
+    "1171": true,
+    "1172": false,
+    "1173": false,
+    "1174": false,
+    "1175": false,
+    "1176": false,
+    "1177": false,
+    "1178": false,
+    "1179": false,
+    "1180": false,
+    "1181": false,
+    "1182": false,
+    "1183": false,
+    "1184": false,
+    "1185": false,
+    "1186": false,
+    "1187": false,
+    "1188": false,
+    "1189": false,
+    "1190": false,
+    "1191": false,
+    "1192": false,
+    "1193": false,
+    "1194": false,
+    "1195": false,
+    "1196": false,
+    "1197": false,
+    "1198": false,
+    "1199": false,
+    "1200": false,
+    "1201": false,
+    "1202": false,
+    "1203": false,
+    "1204": false,
+    "1205": false,
+    "1206": false,
+    "1207": false,
+    "1208": false,
+    "1209": false,
+    "1210": false,
+    "1211": false,
+    "1212": false,
+    "1213": false,
+    "1214": false,
+    "1215": false,
+    "1216": false,
+    "1217": false,
+    "1218": false,
+    "1219": false,
+    "1220": false,
+    "1221": false,
+    "1222": false,
+    "1223": false,
+    "1224": false,
+    "1225": false,
+    "1226": false,
+    "1227": false,
+    "1228": false,
+    "1229": false,
+    "1230": true,
+    "1231": false,
+    "1232": true,
+    "1233": true,
+    "1234": true,
+    "1235": true,
+    "1236": true,
+    "1237": false,
+    "1238": true,
+    "1239": true,
+    "1240": true,
+    "1241": true,
+    "1242": true,
+    "1243": true,
+    "1244": true,
+    "1245": true,
+    "1246": true
+  },
+  "selectedNodeId": "1000",
+  "saveTime": "2025-12-28T12:39:20.370Z",
+  "version": "1.0"
+}
